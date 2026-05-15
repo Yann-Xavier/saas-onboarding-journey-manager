@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>SaaS Onboarding Journey Manager</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app">
+      <header class="topbar">
+        <div>
+          <p class="eyebrow">Portfolio CS/CX</p>
+          <h1>SaaS Onboarding Journey Manager</h1>
+          <p class="subtitle">Controle operacional de implantacao, bloqueios e ativacao de clientes.</p>
+        </div>
+
+        <section class="filters" aria-label="Filtros do onboarding">
+          <label>
+            <span>Status</span>
+            <select id="statusFilter"></select>
+          </label>
+          <label>
+            <span>Responsavel</span>
+            <select id="ownerFilter"></select>
+          </label>
+          <label>
+            <span>Busca</span>
+            <input id="searchInput" type="search" placeholder="Cliente ou etapa" autocomplete="off" />
+          </label>
+        </section>
+      </header>
+
+      <section class="kpi-grid" id="kpiGrid" aria-label="Indicadores de onboarding"></section>
+
+      <section class="layout">
+        <article class="panel">
+          <div class="panel-header">
+            <div>
+              <h2>Jornadas em andamento</h2>
+              <p>Clientes ordenados por prioridade operacional.</p>
+            </div>
+            <span id="resultCount" class="result-count">0 clientes</span>
+          </div>
+          <div class="journey-list" id="journeyList"></div>
+        </article>
+
+        <aside class="panel">
+          <div class="panel-header">
+            <div>
+              <h2>Detalhe da jornada</h2>
+              <p>Etapas, responsaveis e pontos de bloqueio.</p>
+            </div>
+          </div>
+          <div id="journeyDetail" class="journey-detail"></div>
+        </aside>
+      </section>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
